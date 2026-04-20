@@ -1,0 +1,25 @@
+body{
+font-family: Arial;
+background:#f5f6fa;
+margin:0;
+}
+.navbar{
+background:#222;
+padding:15px;
+}
+.navbar a{
+color:white;
+margin-right:15px;
+text-decoration:none;
+}
+.container{
+max-width:600px;
+margin:40px auto;
+background:white;
+padding:20px;
+border-radius:10px;
+}
+button{
+padding:10px;
+margin-top:10px;
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Quiz</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar">
+<a href="index.html">Home</a>
+<a href="topic1.html">HTML</a>
+<a href="topic2.html">JavaScript</a>
+<a href="quiz.html">Quiz</a>
+</nav>
+<div class="container">
+<h1>Quiz</h1>
+<form id="quizForm">
+
+<p>1. JavaScript makes websites ______.</p>
+<input type="text" id="q1">
+
+<p>2. Which is NOT a JS data type?</p>
+<label><input type="radio" name="q2" value="string">String</label>
+<label><input type="radio" name="q2" value="boolean">Boolean</label>
+<label><input type="radio" name="q2" value="element">Element</label>
+
+<p>3. Which selects an element?</p>
+<label><input type="radio" name="q3" value="getElementById">getElementById()</label>
+<label><input type="radio" name="q3" value="print">print()</label>
+
+<p>4. DOM stands for?</p>
+<label><input type="radio" name="q4" value="Document Object Model">Document Object Model</label>
+<label><input type="radio" name="q4" value="Data Object Model">Data Object Model</label>
+
+<p>5. Select events:</p>
+<label><input type="checkbox" value="click" class="q5">Click</label>
+<label><input type="checkbox" value="hover" class="q5">Hover</label>
+<label><input type="checkbox" value="sleep" class="q5">Sleep</label>
+
+<br><br>
+<button type="button" onclick="submitQuiz()">Submit</button>
+<button type="button" onclick="resetQuiz()">Reset</button>
+
+</form>
+
+<div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
